@@ -10,7 +10,14 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Email: xw914@nyu.edu</p>
-    <p>New York, NY </p>
+    <p>
+      <a href="https://scholar.google.com/citations?user=rqS0LnIAAAAJ"
+         target="_blank"
+         rel="noopener noreferrer"
+         title="Google Scholar">
+        <i class="ai ai-google-scholar"></i> Google Scholar
+      </a>
+    </p>
 
 news: false # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
