@@ -17,4 +17,8 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-I am an MS in Computer Science student at NYU Courant and a research associate at NYU Grossman School of Medicine. Broadly, I work on AI for Science, focusing on theory-driven generative models and physics-informed machine learning for biomedicine. My interests include generative modeling and sampling for biology, optimal transport, differential geometry, and scientific machine learning for solving PDEs. Before research, I worked as a reporter at a business magazine in New York, covering macroeconomics, tech companies, and U.S.–Asia relations. I also studied international relations and economics at Johns Hopkins University.
+My research interests lie at the intersection of **generative modeling, representation learning, and reasoning and decision-making**. I am particularly interested in combining representation learning with generative inference to help AI systems reason, plan, and adapt to new goals and constraints.
+
+To tackle on these problems, I use ideas from **optimal transport, geometric symmetries, and scientific machine learning**. You can read more about my work below.
+
+I hold an M.S. in Computer Science from New York University. Before, I worked as a business reporter in New York.
