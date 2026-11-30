@@ -26,6 +26,6 @@ social: false # includes social icons at the bottom of the page
 
 My research interests lie at the intersection of **generative modeling, representation learning, and reasoning and decision-making**. I am particularly interested in combining representation learning with generative inference to help AI systems reason, plan, and adapt to new goals and constraints.
 
-To tackle on these problems, I use ideas from **optimal transport, geometric symmetries, and scientific machine learning**. You can read more about my work below.
+To tackle on these problems, I use ideas from optimal transport, geometric symmetries, and scientific machine learning. You can read more about my work below.
 
 I hold an M.S. in Computer Science from New York University. Before, I worked as a business reporter in New York.
